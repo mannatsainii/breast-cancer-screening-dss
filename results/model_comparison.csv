@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1
+Decision Tree,0.939,0.907,0.929,0.918
+KNN (k=5),0.956,0.951,0.929,0.94
+SVM,0.982,0.976,0.976,0.976

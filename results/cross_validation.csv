@@ -1,0 +1,4 @@
+,CV Accuracy,CV Accuracy Std,CV Recall,CV Recall Std
+Decision Tree,0.916,0.014,0.896,0.032
+KNN (k=5),0.965,0.006,0.925,0.009
+SVM,0.979,0.013,0.962,0.019

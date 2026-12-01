@@ -1,0 +1,31 @@
+|--- worst radius <= 16.80
+|   |--- worst concave points <= 0.14
+|   |   |--- area error <= 91.56
+|   |   |   |--- area error <= 38.60
+|   |   |   |   |--- class: 1
+|   |   |   |--- area error >  38.60
+|   |   |   |   |--- class: 1
+|   |   |--- area error >  91.56
+|   |   |   |--- class: 0
+|   |--- worst concave points >  0.14
+|   |   |--- worst texture <= 25.62
+|   |   |   |--- mean concave points <= 0.08
+|   |   |   |   |--- class: 1
+|   |   |   |--- mean concave points >  0.08
+|   |   |   |   |--- class: 0
+|   |   |--- worst texture >  25.62
+|   |   |   |--- worst symmetry <= 0.27
+|   |   |   |   |--- class: 1
+|   |   |   |--- worst symmetry >  0.27
+|   |   |   |   |--- class: 0
+|--- worst radius >  16.80
+|   |--- texture error <= 0.47
+|   |   |--- class: 1
+|   |--- texture error >  0.47
+|   |   |--- worst concavity <= 0.19
+|   |   |   |--- mean texture <= 21.35
+|   |   |   |   |--- class: 1
+|   |   |   |--- mean texture >  21.35
+|   |   |   |   |--- class: 0
+|   |   |--- worst concavity >  0.19
+|   |   |   |--- class: 0
